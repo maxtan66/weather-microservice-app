@@ -50,7 +50,7 @@ cd WeatherMicroservice
 ### Run Locally
 
 ```
-dotnet run --project WeatherMicroservice.API
+dotnet run --project WeatherMicroservice.API 
 ```
 
 * The API will run on `https://localhost:5001` (or configured port)
