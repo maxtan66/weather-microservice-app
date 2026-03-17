@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherMicroservice", "WeatherMicroservice\WeatherMicroservice.csproj", "{88C4F822-A242-4348-A43D-663A5CCA00E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherMicroservice.Tests", "WeatherMicroservice.Tests\WeatherMicroservice.Tests.csproj", "{EE6D4827-CE0A-4F92-B352-103AB22E6320}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{88C4F822-A242-4348-A43D-663A5CCA00E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88C4F822-A242-4348-A43D-663A5CCA00E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88C4F822-A242-4348-A43D-663A5CCA00E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88C4F822-A242-4348-A43D-663A5CCA00E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE6D4827-CE0A-4F92-B352-103AB22E6320}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE6D4827-CE0A-4F92-B352-103AB22E6320}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE6D4827-CE0A-4F92-B352-103AB22E6320}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE6D4827-CE0A-4F92-B352-103AB22E6320}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

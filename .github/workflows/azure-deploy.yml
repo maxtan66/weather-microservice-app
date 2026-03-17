@@ -1,0 +1,44 @@
+name: Build and Deploy Weather API
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-test-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v3
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Restore dependencies
+        run: dotnet restore ./WeatherMicroservice/WeatherMicroservice.sln
+
+      - name: Build
+        run: dotnet build ./WeatherMicroservice/WeatherMicroservice.sln --configuration Release --no-restore
+
+      - name: Test
+        run: dotnet test ./WeatherMicroservice/WeatherMicroservice.sln --no-restore --verbosity normal
+
+      - name: Publish
+        run: dotnet publish ./WeatherMicroservice/WeatherMicroservice/WeatherMicroservice.csproj --configuration Release --output ./publish
+
+      - name: Login to Azure
+        uses: azure/login@v1
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+        
+      - name: Deploy to Azure 
+        uses: azure/webapps-deploy@v2
+        with:
+          app-name: WeatherMicroservice2026
+          slot-name: production
+          publish-profile: ${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }}
+          package: ./publish

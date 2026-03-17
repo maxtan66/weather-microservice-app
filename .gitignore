@@ -1,0 +1,22 @@
+# Build artifacts
+**/bin/
+**/obj/
+
+# Rider
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets / environment files
+**/appsettings*.Development.json
+*.env
+*.PublishSettings
+
+# SQLite DB files (optional)
+**/App_Data/*.db
